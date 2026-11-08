@@ -154,11 +154,12 @@ USAGE
                             line:  current text in line, excluding indent and
                                    trailing whitespace
                             exactline:  exact current line
-                            from-cursor:only consider the text from the beginning
+                            to-cursor:  only consider the text from the beginning
                                         of the line up to the cursor; ignore text
-                                        before the cursor
-                            to-cursor:  only consider the text from the cursor to
-                                        the end of the line
+                                        after the cursor
+                            from-cursor:only consider the text from the cursor to
+                                        the end of the line; ignore text before
+                                        the cursor
                             selection:  only highlight selected text, in normal
                                         mode, nothing is selected
                             *-iw:       allow for variations in whitespace (also
